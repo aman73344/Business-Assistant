@@ -1,7 +1,8 @@
 import { Pool } from 'pg'
+import 'dotenv/config'
 
 const pool = new Pool({
-  connectionString: 'postgresql://neondb_owner:npg_EUtKDIQ0uR8j@ep-damp-morning-an2ej0wc.c-6.us-east-1.aws.neon.tech/neondb?sslmode=require',
+  connectionString: process.env.DATABASE_URL,
   connectionTimeoutMillis: 10000,
 })
 
